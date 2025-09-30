@@ -1,0 +1,141 @@
+.icons {
+    height: 32px;
+    width: 32px;
+}
+.icon {
+    height: 128px;
+    width: 128px;
+}
+header {
+    background-color: rgb(38, 58, 58);
+    padding: 15px 0;
+}
+footer{
+background-color: rgb(38, 58, 58);
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+footer h4 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+footer .nav {
+    justify-content: center;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #263a3a;
+    object-fit: cover;
+    margin: 0 auto;
+    display: block;
+}
+
+.profile-card {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 15px;
+}
+
+.profile-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.profile-wrapper {
+    flex: 0 0 30%;
+    margin-bottom: 20px;
+}
+
+.service-layout {
+    display: flex;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.service-list {
+    flex: 1;
+}
+
+.service-table {
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .service-layout {
+        flex-direction: column;
+    }
+    
+    .profile-wrapper {
+        flex: 0 0 100%;
+    }
+}
+
+/* Stilovi za Novosti stranicu */
+.news-title {
+    color: #263a3a;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.square-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+.square-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.square-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.square-card:hover img {
+    transform: scale(1.05);
+}
+
+.news-grid {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.news-item {
+    padding: 10px;
+}
+
+.news-caption {
+    text-align: center;
+    margin-top: 10px;
+    color: #263a3a;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .square-card {
+        border-radius: 8px;
+    }
+    
+    .news-item {
+        padding: 5px;
+    }
+}
